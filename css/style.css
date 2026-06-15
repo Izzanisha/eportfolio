@@ -1,0 +1,167 @@
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+
+    background:url("../images/wallpaper.jpg");
+    background-size:cover;
+    background-attachment:fixed;
+
+    color:#333;
+    scroll-behavior:smooth;
+}
+
+header{
+    position:sticky;
+    top:0;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 40px;
+
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(10px);
+
+    z-index:999;
+}
+
+.logo{
+    font-weight:700;
+    color:#2e7d32;
+    font-size:22px;
+}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#2e7d32;
+    font-weight:500;
+}
+
+.hero{
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    background:rgba(255,255,255,0.75);
+    padding:40px;
+    border-radius:25px;
+}
+
+.hero h1{
+    font-size:60px;
+}
+
+.btn{
+    display:inline-block;
+
+    margin-top:10px;
+    margin-right:10px;
+
+    background:#66bb6a;
+    color:white;
+
+    padding:12px 25px;
+    border-radius:25px;
+
+    text-decoration:none;
+}
+
+.btn:hover{
+    background:#2e7d32;
+}
+
+section{
+    padding:70px;
+}
+
+h2{
+    text-align:center;
+    color:#2e7d32;
+}
+
+.card{
+    display:flex;
+    gap:25px;
+
+    background:rgba(255,255,255,0.85);
+
+    padding:25px;
+    margin:25px 0;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img{
+    width:250px;
+    border-radius:15px;
+    object-fit:cover;
+}
+
+.profile-card img{
+    width:220px;
+    border-radius:50%;
+    border:6px solid #66bb6a;
+}
+
+.skills-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+}
+
+.skill{
+    background:rgba(255,255,255,0.85);
+
+    text-align:center;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    font-weight:600;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+
+    background:rgba(255,255,255,0.8);
+}
+
+@media(max-width:768px){
+
+.card{
+    flex-direction:column;
+}
+
+.card img{
+    width:100%;
+}
+
+.hero h1{
+    font-size:35px;
+}
+
+header{
+    flex-direction:column;
+}
+
+nav{
+    margin-top:10px;
+}
+
+}
